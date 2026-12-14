@@ -1,11 +1,13 @@
 ---
 name: create-bookmark
-description: Create a complete bookmark proposal for the cpzjunior/bookmarks repository from a URL — extract the page's real content, write equivalent Brazilian Portuguese and English descriptions, classify it using the repository's category-specific guidance, and produce ready-to-paste entries for both README files. Use whenever the user wants to add, save, catalog, describe, classify or categorize a link or resource in this repository, or pastes a URL and asks where it belongs — even if they don't say "bookmark". Also covers partial requests such as only describing a link, only classifying it, or checking whether it already exists. Triggers include "adicionar bookmark", "novo link", "classificar esse link", "descrever esse site", "add this to the list".
+description: Create a complete bookmark proposal for the cpzjunior/bookmarks repository from a URL — extract the page's real content, write equivalent Brazilian Portuguese and English descriptions, choose the folder and topic, and produce ready-to-paste entries for both README files. Use whenever the user wants to add, save, catalog, describe, classify or categorize a link or resource in this repository, or pastes a URL and asks where it belongs — even if they don't say "bookmark". Also covers partial requests such as only describing a link, only classifying it, or checking whether it already exists. Triggers include "adicionar bookmark", "novo link", "classificar esse link", "descrever esse site", "add this to the list".
 ---
 
-# Bookmark Create
+# Create Bookmark
 
 Turn a URL into a reviewable bookmark proposal for this repository: **extract → describe → classify → propose**. The workflow is read-only. It produces text for the user to review; it does not edit the repository.
+
+`CONTRIBUTING.pt-BR.md` is the source of truth for where entries go and how they are written. Read it before classifying or proposing, and follow it where it differs from this file.
 
 ## Input
 
@@ -20,73 +22,77 @@ Operations — infer from the request, default to the full run:
 | Only extract / summarize a link | 1 |
 | Only describe (user supplies title/content) | 2 |
 | Only classify (user supplies title/content) | 3 |
-| Check whether a link already exists | 3 |
+| Check whether a link already exists | 3.1 |
 
 If a step needs input the user hasn't given (no URL or no usable content), ask for exactly that and stop.
 
 ## Step 1 — Extract
 
-Read the page with an available web or browser tool, or `curl`. If the page cannot be read, ask the user for its title and a pasted summary or page text.
+Read the page with an available web or browser tool, or `curl`. From that content only:
 
-From that content only:
+- Identify what the resource is: GitHub repository, tool, website, course, list, article or video.
+- Determine its title:
+  - GitHub repository: `owner/repo`, exactly as in the URL.
+  - Article or video: the original, untranslated title, plus its author or channel. For YouTube, `https://www.youtube.com/oembed?format=json&url=<video url>` returns both.
+  - Anything else: the resource's official name; trim site-name suffixes like " | Site" when they add nothing.
+- For articles and videos, determine the language of the content (Portuguese or English).
+- Write a concise factual summary of its purpose. Keep technical names intact; ignore ads, navigation and boilerplate.
 
-- Determine the resource's real title (prefer the page title; trim site-name suffixes like " | Site" when they add nothing; for YouTube keep the author in parentheses as the repository does).
-- Identify what it is (repository, article, documentation, video, channel, tool, website) and its main subject and purpose.
-- Write a concise factual summary sufficient for the next steps. Keep technical names and terminology intact.
-- Ignore ads, navigation and boilerplate.
-
-If the page cannot be read or its content is too thin to identify the resource (for example, a JavaScript-only page, login wall or blocked bot), stop and ask for the title and a pasted summary. Never infer content from the URL alone or invent details.
+If the page cannot be read or is too thin to identify the resource (JavaScript-only page, login wall, blocked bot), stop and ask for the title and a pasted summary. Never infer content from the URL alone or invent details.
 
 ## Step 2 — Describe
 
-Write one Brazilian Portuguese description, then translate it to English. Both must carry exactly the same information. Keep the descriptions concise, factual and focused on the resource's usefulness. Do not mix classification advice into them.
+Write one Brazilian Portuguese description, then translate it to English. Both carry exactly the same information. Follow the description rules in `CONTRIBUTING.pt-BR.md`: one objective sentence, starting with a noun and no article, ending with a period, keeping established English terms such as "open source" and "self-hosted". Do not mix classification advice into the descriptions.
 
-## Step 3 — Discover and classify
+## Step 3 — Classify
 
-1. Discover categories from the repository root. A category is a top-level, non-hidden folder containing one or both of `README.md` and `README.pt-BR.md`. Ignore `.skills` and other hidden or unrelated folders.
-2. Read each category's `CATEGORY.md` when it exists. Its `description` and instructions define what belongs in that category and any category-specific organization or rules. Read the relevant category's full file before classifying.
-3. For a category without `CATEGORY.md`, infer its purpose from the category table in the root README files and its own README headings and entries. Treat these as legacy categories; do not assume there is a fixed category list.
-4. Choose the most appropriate category and subcategory using the category instructions and existing headings in its Portuguese and English README files. Preserve the heading and placement conventions used there.
-   - If two categories are similarly plausible, ask the user which one.
-   - If no category fits, suggest creating one using `references/category-template.md`; do not classify it into an unrelated category.
-   - If a category fits but no existing subcategory does, suggest a new heading rather than silently adding one.
-5. If a URL was provided, check every category's `README.md` and `README.pt-BR.md` for that exact URL. If it already exists, report all matching locations and stop before proposing another entry, unless the user wants a duplicate.
-
-Do not invent categories, subcategories, category rules or existing entries. If repository files cannot be inspected, say what could not be verified and ask the user for the relevant category contents.
+1. **Check for duplicates.** Search every `README.md` and `README.pt-BR.md` in the repository, including media subfolders, for the exact URL and for the same resource under another URL (for example a project's GitHub repository and its documentation site). If found, report every location and stop, unless the user wants a duplicate.
+2. **Choose the kind of folder.**
+   - Something to read, watch or listen to (article, video) → the media folder (`articles/`, `videos/`), then the subfolder named after its subject. Videos must be individual videos, not channels or playlists.
+   - Anything else → the subject folder at the repository root, by the resource's primary purpose, not its language or hosting platform.
+3. **Find the folder.** Folders are the non-hidden directories containing `README.md` and `README.pt-BR.md`; their purposes are summarized in the tables of the root `README.pt-BR.md`. Read the candidate folder's README files before deciding.
+4. **Choose the topic.** Pick the `##` heading in that folder that best fits. Use the exact heading text of each language file.
+   - If two folders or topics are similarly plausible, ask the user.
+   - If no folder fits, suggest a new kebab-case subject folder with its title in both languages. A new media subfolder must reuse an existing subject folder's name.
+   - If a folder fits but no topic does, suggest a new heading in both languages.
+   - Never create folders or headings without the user's approval.
 
 ## Step 4 — Propose
 
-Return a single proposal in this shape (surrounding labels use the user's language; entries follow the repository's format):
+Return a single proposal in this shape (labels in the user's language):
 
 ```text
 URL:            <url>
 Título:         <title>
-Categoria:      <existing category>            (or "— nova, ver sugestão")
-Subcategoria:   <existing subcategory, PT / EN> (or "— nova, ver sugestão")
-Referência:     <CATEGORY.md or README used to classify/style the entry>
+Pasta:          <folder path, e.g. security or videos/data>   (or "— nova, ver sugestão")
+Tópico:         <PT heading> / <EN heading>                   (or "— novo, ver sugestão")
 Justificativa:  <1–3 sentences>
 
-Entrada para <category>/README.pt-BR.md, sob "<PT heading>":
+Entrada para <folder>/README.pt-BR.md, sob "<PT heading>":
 - [Title](url): Descrição em português.
 
-Entrada para <category>/README.md, sob "<EN heading>":
+Entrada para <folder>/README.md, sob "<EN heading>":
 - [Title](url): English description.
 ```
 
-Omit any entry block that cannot yet be placed because the user needs to approve a new category or subcategory. In that case, provide the suggested category or heading and explain why it fits. For a new category, include the suggested kebab-case folder name and a draft `CATEGORY.md` based on `references/category-template.md`.
+For articles and videos, each entry starts with the language marker and includes the author:
 
-Read the relevant category's README files before proposing entries. Match their exact entry format, heading names, ordering and language conventions; do not assume all categories use the same structure.
+```text
+- 🇧🇷 [Título original (Autor)](url): Descrição.
+```
 
-## Error handling
+Say where the entry goes in alphabetical order within the topic (ignoring case). Omit entry blocks that depend on a new folder or topic the user has not approved yet; give the suggestion and why it fits instead.
 
-- Extraction insufficient → stop and ask; keep nothing invented.
-- Description unsupported by the page content → return the extraction result and say what's missing.
-- Category guidance or README unavailable → report what could not be inspected; do not guess classification or placement.
-- If a later step fails, still show the results of the earlier steps.
+## Applying an approved proposal
+
+Only when the user reviews a proposal and explicitly asks to apply it:
+
+- Insert the entry in both language files, in alphabetical position within the topic.
+- When creating a folder, add both README files with the language switcher header used by the other folders, and add the folder to the matching table in both root READMEs. For a new media subfolder, also add it to the media folder's index and include the breadcrumb line used by the other subfolders.
+- Keep the files' existing line endings.
 
 ## Restrictions
 
-- Read-only: never create, edit or delete repository files while running this workflow. Only if the user reviews a proposal and explicitly asks to apply it may you insert entries or create a category.
-- New categories and subcategories are proposals requiring user approval; never create directories or headings on your own.
-- Do not generate descriptions from assumptions, and do not mix classification advice into descriptions.
-- Never invent a reference, source, fact or URL.
+- Read-only until the user approves a proposal and asks to apply it.
+- Do not generate descriptions from assumptions or invent references, facts or URLs.
+- If a later step fails, still show the results of the earlier steps.

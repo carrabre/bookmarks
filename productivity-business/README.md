@@ -1,0 +1,44 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
+# Management, Productivity, and Business Applications
+
+## CRM and Customer Service
+
+- [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot): Open-source omnichannel customer service platform that centralizes customer conversations from chat, email, WhatsApp, and social media in a shared inbox, with automation and AI capabilities.
+- [frappe/crm](https://github.com/frappe/crm): Open-source CRM for managing customers, leads, and sales opportunities, with a sales pipeline, Kanban view, activities, and integrations with WhatsApp and ERPNext.
+- [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM): Open-source, self-managed CRM for sales operations with AI agents and native WhatsApp integration, with support for MCP, multi-tenancy, and LGPD.
+- [useopendesk/opendesk](https://github.com/useopendesk/opendesk): Open-source customer service platform with a shared inbox, real-time chat, and team collaboration.
+
+## Financial Management and Invoicing
+
+- [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii): Personal financial management application for tracking income, expenses, budgets, accounts, and cash flow.
+- [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): Financial and business management application offering invoicing, quotes, project management, time tracking, and payment monitoring, with a self-hosting option.
+
+## Project and Operations Management
+
+- [kanboard/kanboard](https://github.com/kanboard/kanboard): Open-source, self-hosted project management software based on the Kanban methodology.
+- [Worklenz/worklenz](https://github.com/Worklenz/worklenz): Integrated project management tool for teams, bringing together task management, resources, schedules, and time tracking.
+
+## Educational Management
+
+- [ZaqueuCavalcante/estud](https://github.com/ZaqueuCavalcante/estud): Educational management platform developed using technologies from the .NET ecosystem and web applications.
+
+## Productivity and Personal Organization
+
+- [alextselegidis/easyappointments](https://github.com/alextselegidis/easyappointments): Self-hosted appointment scheduling application, with Google Calendar synchronization and a REST API.
+- [calcom/cal.diy](https://github.com/calcom/cal.diy): Open-source appointment scheduling platform based on Cal.com, allowing users to manage availability, bookings, and calendars through self-hosted deployment.
+- [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym): Open-source application for workout planning, exercise tracking, and physical activity logging, with support for iOS, Apple Watch, and Android. It can also be hosted on your own infrastructure.
+- [ericerkz/kept](https://github.com/ericerkz/kept): Note-taking application inspired by Google Keep, with support for iOS, Android, offline operation, and optional synchronization. It can be run on your own server.
+- [Leandro-Juan/paladio](https://github.com/Leandro-Juan/paladio): Self-hosted travel planner with an AI assistant that builds personalized itineraries, tracks flight and hotel prices, manages budgets, and keeps bookings private on your own server.
+
+## Publishing and Social Media
+
+- [getopenpost/openpost](https://github.com/getopenpost/openpost): Tool for creating, adapting, scheduling, and tracking social media posts, with self-hosting capabilities.
+- [inovector/mixpost](https://github.com/inovector/mixpost): Self-hosted tool for scheduling, publishing, and managing social media content, an alternative to Buffer with no subscriptions or limits.
+- [TryGhost/Ghost](https://github.com/TryGhost/Ghost): Open-source publishing platform for blogs, newsletters, subscriptions, and memberships.
+
+## Business Intelligence and Analytics
+
+- [metabase/metabase](https://github.com/metabase/metabase): Open source Business Intelligence and data analytics platform that allows users to connect databases, run SQL queries, create dashboards and reports, configure alerts, and provide embedded analytics. It also offers data modeling features and AI-powered functionality.
+- [umami-software/umami](https://github.com/umami-software/umami): Privacy-focused web and product analytics platform without cookies, with metrics for traffic, campaigns, behavior, conversions, and revenue, available self-hosted or in the cloud.
