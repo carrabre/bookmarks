@@ -155,6 +155,7 @@
 - [Composio](https://github.com/ComposioHQ/composio): Infrastructure for AI agents with integration to more than a thousand tools, context management, authentication, and isolated execution environments.
 - [different-ai/openwork](https://github.com/different-ai/openwork): Open-source alternative to Claude Cowork, based on OpenCode, for delegating tasks to AI agents.
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential): AI model gateway that allows the use of custom providers or hosted models, with support for local deployment, a marketplace, and cost optimization.
+- [PiBot](https://github.com/w01fb0ss/PiBot): Local-first desktop application that runs a team of AI agents on your own computer (macOS, Windows, and Linux), with approval before risky actions, control from your phone, computer and browser use, MCP support, and integration with Claude Code and Codex.
 - [rudderlabs/devbox](https://github.com/rudderlabs/devbox): Isolated cloud environment for autonomous execution of engineering tasks, with an independent sandbox for each activity.
 - [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight): Memory system for AI agents that continuously learns from interactions and stored information.
 
@@ -298,6 +299,9 @@
 
 - [Awesome React Components](https://github.com/brillout/awesome-react-components): Curated list of components and libraries for developing interfaces with React.
 - [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance): Collection of Google Chrome guidelines, best practices, and recommendations to keep coding agents up to date on modern web development standards.
+- [Open SaaS](https://github.com/wasp-lang/open-saas): Free, open-source template for building SaaS applications with Wasp, React, Node.js, and Prisma, including authentication, payments, an admin dashboard, analytics, file uploads, and documentation.
+- [Payload](https://github.com/payloadcms/payload): Open-source full-stack framework based on Next.js that provides a TypeScript backend and admin panel, usable as a headless CMS or as a foundation for applications.
+- [WooCommerce](https://github.com/woocommerce/woocommerce): Customizable, open-source e-commerce platform built on WordPress for creating online stores and e-commerce solutions.
 
 ### 4.3. Development Tools and Command Line
 
@@ -355,6 +359,7 @@
 
 - [Awesome REST](https://github.com/marmelab/awesome-rest): Collaborative list of materials, tools, and references on REST API architecture, development, testing, and performance.
 - [BrasilAPI](https://github.com/BrasilAPI/BrasilAPI): Open-source project that provides free APIs for retrieving Brazilian information and integrating it into applications.
+- [Evolution API](https://github.com/evolution-foundation/evolution-api): Open-source API for WhatsApp integration, with support for chatbots and integrations with tools such as Chatwoot, Typebot, n8n, Dify, and OpenAI.
 - [freellmapi](https://github.com/tashfeenahmed/freellmapi): Unified gateway for accessing free artificial intelligence providers through an API compatible with OpenAI and Anthropic standards. Offers provider routing, failover, key management, support for multimodal models, and integration with agents and programming tools.
 - [Public APIs](https://github.com/public-apis/public-apis): Collaborative catalog of public and free APIs, organized by category to make it easier to discover services and data sources.
 
@@ -420,6 +425,7 @@
 ### 9.2. Observability and Monitoring
 
 - [OpenObserve](https://github.com/openobserve/openobserve): Open-source observability platform for centralizing logs, metrics, traces, application monitoring, RUM, session replay, and LLM observability. It offers simplified deployment and a self-hosting option.
+- [Uptime Kuma](https://github.com/louislam/uptime-kuma): Self-hosted tool for monitoring the availability of websites and services, with a web interface and notifications.
 
 ### 9.3. Incident Management and Postmortems
 
@@ -439,7 +445,9 @@
 
 - [Awesome Hacking](https://github.com/carpedm20/awesome-hacking): Tutorials, tools, and reference materials on hacking and information security.
 - [CyberStrike](https://github.com/CyberStrikeus/CyberStrike): Open-source AI-powered offensive security platform for automating penetration tests and red team activities.
+- [Decepticon](https://github.com/BitterSecurity/Decepticon): Autonomous hacking agent for red team operations, based on LLMs, LangChain, and LangGraph.
 - [Sherlock](https://github.com/sherlock-project/sherlock): Open-source OSINT tool that searches usernames across hundreds of social networks and online platforms, identifying potential profiles associated with the same identifier. Supports searches for multiple users and exports results in different formats.
+- [Strix](https://github.com/usestrix/strix): Open-source AI agent-based penetration testing tool for finding and fixing vulnerabilities in applications.
 
 ### 10.3. Malware Analysis and Reverse Engineering
 
@@ -454,6 +462,7 @@
 
 ### 10.5. Agent and Skill Security
 
+- [iFixAi](https://github.com/ifixai-ai/iFixAi): Command-line tool for independent auditing of AI agents, assessing whether an agent does what it is supposed to do, with checks for risks such as hallucination and prompt injection and references to frameworks such as the EU AI Act, ISO 42001, NIST AI RMF, and OWASP LLM.
 - [Skill Scanner](https://github.com/cisco-ai-defense/skill-scanner): Security scanner for evaluating skills used by AI agents and identifying potential threats.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector): Security scanner for AI agent skills, identifying vulnerabilities, prompt injection, data exfiltration, and supply chain risks.
 
@@ -465,6 +474,7 @@
 
 ### 11.1. Automated Testing and QA
 
+- [App Store Compliance](https://github.com/mjmirza/app-store-compliance): Open playbook and pre-submission guard for avoiding App Store and Google Play rejections, with documented rejection patterns and fixes, privacy manifest and Data safety checks, tracked regulatory deadlines, and a skill for coding agents.
 - [E2E](https://github.com/e2e-inc/e2e): End-to-end test automation framework for web and mobile applications, with features for interface testing and automated workflows.
 - [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers): Exploratory testing framework for mobile applications using Claude Code agents, running on iOS simulators and Android emulators to identify issues in workflows, layouts, translations, and accessibility.
 - [Tapflow](https://github.com/jo-duchan/tapflow): Self-hosted platform for providing iOS and Android device simulators via streaming, facilitating mobile testing and team QA activities.
@@ -502,7 +512,9 @@
 ### 12.3. Diagrams and Visual Architecture
 
 - [Archify](https://github.com/tt-a1i/archify): Skill for transforming ideas, plans, or codebases into interactive diagrams, supporting architecture documentation and system design.
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design): Editorial diagram design skill for agents such as Claude Code, Codex, GitHub Copilot, and Cursor, with 54 diagram types generated as self-contained HTML and SVG.
 - [draw.io](https://github.com/jgraph/drawio): Browser-based diagram editor, with features for creating flowcharts, technical diagrams, architecture maps, and other visual elements.
+- [Excalidraw](https://github.com/excalidraw/excalidraw): Collaborative virtual whiteboard for creating diagrams and sketches with a hand-drawn look.
 - [Stack Diagram](https://github.com/caru-ini/stack-diagram): Skill for AI agents that generates architecture and technology stack diagrams from a textual description, using official logos.
 
 ### 12.4. Image Generation and Visual References
@@ -619,6 +631,7 @@
 ### 17.1. Hardware Architecture and Acceleration
 
 - [llm.asm](https://github.com/alesha-pro/llm.asm): Implementation of language models and inference engines in x86-64 Assembly, including running LLMs directly on hardware, without dependencies on Linux, CUDA, or conventional runtimes, as well as model training projects and bare-metal operating systems.
+- [MFlashKV](https://github.com/MiniMax-AI/MFlashKV): MiniMax library that lets accelerator kernels (NVIDIA CUDA and Ascend) read and write blocks directly on NVMe SSDs, locally or over RDMA, without CPU mediation in the data path.
 - [OpenTPU](https://github.com/FeSens/openTPU): Open-source AI accelerator project that brings together RTL implementation, instruction set, simulator, compiler, and profiler for running AI models on FPGA hardware.
 
 ## 18. Blockchain and Web3
@@ -644,6 +657,7 @@
 
 ### 19.3. Project and Operations Management
 
+- [Kanboard](https://github.com/kanboard/kanboard): Open-source, self-hosted project management software based on the Kanban methodology.
 - [Worklenz](https://github.com/Worklenz/worklenz): Integrated project management tool for teams, bringing together task management, resources, schedules, and time tracking.
 
 ### 19.4. Educational Management
@@ -653,21 +667,27 @@
 ### 19.5. Productivity and Personal Organization
 
 - [Cal.diy](https://github.com/calcom/cal.diy): Open-source appointment scheduling platform based on Cal.com, allowing users to manage availability, bookings, and calendars through self-hosted deployment.
+- [Easy!Appointments](https://github.com/alextselegidis/easyappointments): Self-hosted appointment scheduling application, with Google Calendar synchronization and a REST API.
 - [Kept](https://github.com/ericerkz/kept): Note-taking application inspired by Google Keep, with support for iOS, Android, offline operation, and optional synchronization. It can be run on your own server.
 - [OpenGym](https://github.com/DuarteSantos8/openGym): Open-source application for workout planning, exercise tracking, and physical activity logging, with support for iOS, Apple Watch, and Android. It can also be hosted on your own infrastructure.
+- [Paladio](https://github.com/Leandro-Juan/paladio): Self-hosted travel planner with an AI assistant that builds personalized itineraries, tracks flight and hotel prices, manages budgets, and keeps bookings private on your own server.
 
 ### 19.6. Publishing and Social Media
 
+- [Ghost](https://github.com/TryGhost/Ghost): Open-source publishing platform for blogs, newsletters, subscriptions, and memberships.
+- [Mixpost](https://github.com/inovector/mixpost): Self-hosted tool for scheduling, publishing, and managing social media content, an alternative to Buffer with no subscriptions or limits.
 - [OpenPost](https://github.com/getopenpost/openpost): Tool for creating, adapting, scheduling, and tracking social media posts, with self-hosting capabilities.
 
 ### 19.7. Business Intelligence and Analytics
 
 - [metabase](https://github.com/metabase/metabase): Open source Business Intelligence and data analytics platform that allows users to connect databases, run SQL queries, create dashboards and reports, configure alerts, and provide embedded analytics. It also offers data modeling features and AI-powered functionality.
+- [Umami](https://github.com/umami-software/umami): Privacy-focused web and product analytics platform without cookies, with metrics for traffic, campaigns, behavior, conversions, and revenue, available self-hosted or in the cloud.
 
 ## 20. Digital Marketing and SEO
 
 ### 20.1. SEO and Website Monitoring
 
+- [Caldrin Search](https://github.com/ankurmans/caldrin-search-oss): SEO and AI-visibility platform with an MCP server, self-hosted on Cloudflare with your own provider keys.
 - [CrawlSEO](https://github.com/crawlseo/crawlseo): Open-source SEO monitoring platform that brings together Google Search Console data, website crawling, Core Web Vitals, technical auditing, and search ranking tracking.
 - [OpenSEO](https://github.com/every-app/open-seo): Open-source SEO platform with keyword research, ranking tracking, competitor analysis, backlinks, and website auditing, including integration with AI agents via MCP and skills.
 
