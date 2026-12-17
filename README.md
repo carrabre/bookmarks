@@ -79,6 +79,8 @@ The [`create-bookmark`](.skills/create-bookmark/SKILL.md) skill helps create new
 
 The [`search-bookmarks`](.skills/search-bookmarks/SKILL.md) skill answers questions about the collection, such as "what do I have for self-hosted monitoring?" or "Portuguese videos about system design", searching by need, subject, author, media type, or language.
 
+A bookmark search is implemented at [cpzjunior.github.io](https://github.com/cpzjunior/cpzjunior.github.io).
+
 ## License
 
 This repository is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
