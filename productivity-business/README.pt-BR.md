@@ -30,7 +30,10 @@
 - [calcom/cal.diy](https://github.com/calcom/cal.diy): Plataforma open source de agendamento de compromissos, baseada no Cal.com, permitindo gerenciar disponibilidade, reservas e calendários com implantação própria.
 - [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym): Aplicativo de código aberto para planejamento de treinos, acompanhamento de exercícios e registro de atividades físicas, com suporte a iOS, Apple Watch e Android. Também pode ser hospedado em infraestrutura própria.
 - [ericerkz/kept](https://github.com/ericerkz/kept): Aplicativo de anotações inspirado no Google Keep, com suporte a iOS, Android, funcionamento offline e sincronização opcional. Pode ser executado em servidor próprio.
+- [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher): Lançador de aplicativos e busca rápida de arquivos para Windows, extensível com plugins da comunidade.
 - [Leandro-Juan/paladio](https://github.com/Leandro-Juan/paladio): Planejador de viagens self-hosted com assistente de IA, que monta roteiros personalizados, acompanha preços de voos e hotéis, controla orçamento e mantém as reservas privadas no próprio servidor.
+- [localsend/localsend](https://github.com/localsend/localsend): Aplicativo open source e multiplataforma para enviar arquivos e mensagens entre dispositivos na rede local, sem internet, alternativo ao AirDrop.
+- [ShareX/ShareX](https://github.com/ShareX/ShareX): Aplicativo open source para Windows que captura e grava a tela, faz anotações, OCR e envia o resultado para dezenas de destinos.
 
 ## Publicação e Redes Sociais
 

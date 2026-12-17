@@ -7,11 +7,24 @@
 
 - [artcc/freelingo](https://github.com/artcc/freelingo): Plataforma open source para aprendizagem de idiomas com currículo estruturado nos níveis CEFR (A1–C2), planos de estudo personalizados, tutor de IA com conversação por voz, exercícios de gramática, vocabulário, compreensão e repetição espaçada.
 - [Claude Academy](https://academy.claude.com/): Plataforma oficial de aprendizado da Anthropic, com cursos e materiais sobre Claude, engenharia de prompts e desenvolvimento de aplicações com IA.
+- [CryptoHack](https://cryptohack.org/): Plataforma gratuita para aprender criptografia moderna resolvendo desafios práticos, de codificação básica a ataques contra RSA e curvas elípticas.
+- [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/): Curso de Stanford sobre como construir modelos de linguagem do zero, com aulas gravadas no YouTube e tarefas públicas no GitHub.
+- [CyberDefenders](https://cyberdefenders.org/blue-team-labs): Plataforma de laboratórios práticos de blue team, com desafios gratuitos de forense, threat hunting, análise de malware e SOC.
+- [farhanashrafdev/90DaysOfCyberSecurity](https://github.com/farhanashrafdev/90DaysOfCyberSecurity): Plano de estudos de 90 dias em segurança da informação, com materiais gratuitos para cada tema, de redes e Linux a pentest e cloud.
 - [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp): Plataforma educacional de código aberto com cursos e exercícios gratuitos de programação, matemática e ciência da computação.
+- [Hugging Face Learn](https://huggingface.co/learn): Catálogo de cursos da Hugging Face sobre LLMs, agentes, context engineering, deep reinforcement learning, difusão, visão computacional, áudio e robótica.
 - [LangChain Academy](https://academy.langchain.com/): Plataforma de cursos sobre LangChain, LangGraph e desenvolvimento de agentes e aplicações baseadas em modelos de linguagem.
+- [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course): Curso gratuito do Google com aulas, visualizações interativas e exercícios sobre os fundamentos de machine learning.
+- [mlabonne/llm-course](https://github.com/mlabonne/llm-course): Curso com roteiros e notebooks no Colab para estudar LLMs, dos fundamentos matemáticos ao fine-tuning, quantização e implantação.
+- [OpenSecurityTraining2](https://opensecuritytraining.info/): Cursos gratuitos e aprofundados de segurança, com trilhas em engenharia reversa, análise de malware, exploração de vulnerabilidades, firmware e segurança de Windows.
 - [ossu/computer-science](https://github.com/ossu/computer-science): Currículo estruturado para estudar ciência da computação de forma autodidata, utilizando recursos gratuitos.
+- [OverTheWire Wargames](https://overthewire.org/wargames/): Wargames gratuitos para praticar Linux e segurança ofensiva em níveis progressivos, começando pelo Bandit.
+- [Practical Deep Learning for Coders](https://course.fast.ai/): Curso gratuito da fast.ai que ensina deep learning de forma prática para programadores, com vídeos, notebooks e livro aberto.
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning): Coleção de tutoriais práticos que ensinam programação por meio da construção de projetos.
 - [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses): Catálogo de disciplinas e cursos universitários gratuitos sobre ciência da computação.
+- [Professor Messer](https://www.professormesser.com/): Cursos gratuitos em vídeo que cobrem todos os objetivos das certificações CompTIA A+, Network+ e Security+.
+- [pwn.college](https://pwn.college/): Plataforma gratuita da Arizona State University para aprender segurança ofensiva com desafios práticos, do terminal e assembly à exploração de binários.
+- [Web Security Academy](https://portswigger.net/web-security): Treinamento online gratuito da PortSwigger sobre segurança de aplicações web, com material teórico e centenas de laboratórios interativos.
 
 ## Livros, Artigos e Materiais de Referência
 
@@ -40,6 +53,8 @@
 
 - [ageron/handson-ml3](https://github.com/ageron/handson-ml3): Conjunto de notebooks práticos para aprender Machine Learning e Deep Learning com Python, Scikit-Learn, Keras e TensorFlow.
 - [jakevdp/PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook): Livro aberto sobre ciência de dados com Python, apresentado em notebooks Jupyter e cobrindo bibliotecas como NumPy, pandas e Matplotlib.
+- [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations): Coleção de mais de 60 implementações em PyTorch de artigos de deep learning, com explicações lado a lado do código, incluindo transformers, difusão e GANs.
+- [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch): Código do livro Build a Large Language Model (From Scratch), que implementa passo a passo em PyTorch um LLM no estilo GPT, do pré-treinamento ao fine-tuning.
 
 ## Idiomas
 

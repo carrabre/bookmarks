@@ -8,6 +8,7 @@
 - [aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide): Guide with generative AI research references, interview materials, notebooks, and other learning resources.
 - [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter): Language model router designed for autonomous agents, with local model selection and support for USDC payments on the Base and Solana networks.
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): Open-source AI gateway that unifies providers and models behind a single endpoint, with routing, quota-based fallback, and features to reduce token consumption.
+- [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide): Guide with techniques, papers, notebooks, and materials on prompt engineering, context engineering, RAG, and AI agents.
 - [dipakkr/awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering): Collection of resources, learning roadmaps, tools, and AI engineering projects, covering LLMs, RAG, agents, MCP, fine-tuning, evaluations, and production systems.
 - [kyrolabs/awesome-langchain](https://github.com/kyrolabs/awesome-langchain): List of tools and projects that use the LangChain framework.
 - [langfuse/langfuse](https://github.com/langfuse/langfuse): Open-source AI engineering platform for gateways, agent observability, evaluations, and prompt management, with support for OpenTelemetry and self-hosting.
@@ -23,14 +24,17 @@
 - [ollama/ollama](https://github.com/ollama/ollama): Tool for running language models locally, including families such as Kimi, DeepSeek, Qwen, Gemma, and others.
 - [open-webui/open-webui](https://github.com/open-webui/open-webui): Web interface for interacting with AI models, with support for Ollama, OpenAI-compatible APIs, RAG, and self-hosting.
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm): LLM inference engine optimized for local execution on conventional CPUs, without requiring a GPU, focusing on low memory consumption and high performance. Provides a server compatible with the OpenAI API and enables running large-scale models on machines with approximately 8 GB of RAM.
+- [vllm-project/vllm](https://github.com/vllm-project/vllm): High-throughput, memory-efficient LLM inference and serving engine with an OpenAI-compatible API.
 
 ## Machine Learning and Deep Learning
 
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind): Educational project for implementing and training small language models (LLMs) from scratch using PyTorch. Covers Transformer architecture, Mixture of Experts (MoE), tokenization, pre-training, supervised fine-tuning (SFT), LoRA, RLHF, RLAIF, reinforcement learning for agents, and model distillation.
 - [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning): Curated list of Machine Learning frameworks, libraries, and tools.
 - [karpathy/minGPT](https://github.com/karpathy/minGPT): Minimalist PyTorch reimplementation of GPT (Generative Pretrained Transformer) model training.
+- [karpathy/nanochat](https://github.com/karpathy/nanochat): Andrej Karpathy's complete, compact implementation for training a ChatGPT-style chat model from scratch on a small GPU budget.
 - [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup): Tool for fine-tuning language models from a YAML configuration, with techniques designed to train models on consumer-grade hardware.
 - [openai/math](https://github.com/openai/math): Project related to the formalization and verification of mathematical concepts using Lean.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth): Tool for fine-tuning and running LLMs locally with faster training and lower GPU memory use.
 
 ## Data Science and MLOps
 
@@ -42,9 +46,11 @@
 
 - [datalab-to/indra](https://github.com/datalab-to/indra): Compact OCR model for extracting text from documents, with CPU execution and a focus on speed and accuracy.
 - [Future-House/paper-qa](https://github.com/Future-House/paper-qa): RAG solution for answering questions about scientific documents, focused on accuracy and answers accompanied by citations.
+- [infiniflow/ragflow](https://github.com/infiniflow/ragflow): Open source RAG engine with deep document understanding, traceable citations, and agent features.
 - [ogkalu2/comic-translate](https://github.com/ogkalu2/comic-translate): Desktop application and browser extension for automatically translating manga, manhwa, webtoons, and comics. Uses text detection, OCR, inpainting, and rendering to replace the original content in images with translations.
 - [SoMarkAI/OXR](https://github.com/SoMarkAI/OXR): Artificial intelligence model for extracting information from documents, combining OCR and vision-language models.
 - [stanford-oval/storm](https://github.com/stanford-oval/storm): LLM-based knowledge curation system that researches a topic and produces structured reports with citations.
+- [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai): Open source crawler and scraper that turns web pages into clean Markdown and structured data for LLMs and RAG pipelines.
 
 ## Image Processing
 

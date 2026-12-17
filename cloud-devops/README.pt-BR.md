@@ -26,15 +26,19 @@
 ## Self-hosting e Serviços de Infraestrutura
 
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted): Diretório de serviços de rede e aplicações web de código aberto que podem ser hospedados em infraestrutura própria.
+- [coollabsio/coolify](https://github.com/coollabsio/coolify): PaaS open source e self-hosted, alternativa a Vercel, Heroku e Netlify, para implantar aplicações, bancos de dados e serviços no próprio servidor.
 - [replit/datacat](https://github.com/replit/datacat): Plataforma open source e self-hosted de observabilidade que centraliza métricas, logs, traces distribuídos, dashboards e alertas, com suporte a OpenTelemetry, compatibilidade com Datadog e armazenamento em PostgreSQL ou ClickHouse.
 - [Self-Hosted Apps and Alternatives](https://selfh.st/apps/): Diretório de aplicações que podem ser hospedadas em infraestrutura própria, apresentando alternativas open source e self-hosted para serviços comerciais e soluções SaaS.
 
 ## Sistemas, Shell e Administração
 
 - [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell): Ferramentas, frameworks, utilitários e materiais de referência para linha de comando e ambientes como Bash, Fish e Zsh.
+- [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil): Utilitário para Windows que instala programas em lote e aplica ajustes, correções e atualizações no sistema a partir de uma única interface.
+- [files-community/Files](https://github.com/files-community/Files): Gerenciador de arquivos moderno e open source para Windows, com abas, painéis duplos, tags e integração com Git.
 - [github/gitignore](https://github.com/github/gitignore): Coleção de modelos de arquivos `.gitignore` para diferentes linguagens, frameworks e ferramentas.
 - [Goblinmine/homelab-diagram](https://github.com/Goblinmine/homelab-diagram): Ferramenta em Python para geração automática de diagramas de infraestrutura de homelab a partir de arquivos YAML. Representa dispositivos, switches, VLANs, conexões de rede, servidores, máquinas virtuais, containers, armazenamento e topologia da infraestrutura. Exporta diagramas nos formatos SVG e PNG.
 - [krezio/roomy](https://github.com/krezio/roomy): Aplicativo open source para Windows que identifica o consumo de espaço em disco e facilita a limpeza de arquivos desnecessários, incluindo caches de aplicações, navegadores, jogos, atualizações do Windows e arquivos temporários, com explicações sobre cada item e opções de limpeza segura.
+- [microsoft/PowerToys](https://github.com/microsoft/PowerToys): Coleção de utilitários da Microsoft para Windows, como FancyZones, PowerToys Run, renomeação em massa e seletor de cores.
 - [moul/awesome-ssh](https://github.com/moul/awesome-ssh): Recursos, ferramentas e referências para SSH, OpenSSH, autenticação e administração de conexões remotas.
 - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): Grande coleção de ferramentas, manuais, cheatsheets, comandos, referências e recursos para profissionais de infraestrutura, DevOps, segurança e administração de sistemas.
 

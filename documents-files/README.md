@@ -5,6 +5,7 @@
 
 ## Document Conversion and Processing
 
+- [docling-project/docling](https://github.com/docling-project/docling): Tool for converting PDFs, Office documents, HTML, and images into Markdown or structured JSON, preserving tables and layout for use with generative AI.
 - [firecrawl/anydoc](https://github.com/firecrawl/anydoc): Document converter to Markdown, with support for Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF.
 - [jgm/pandoc](https://github.com/jgm/pandoc): Universal document converter capable of transforming content between various markup, document, and presentation formats.
 - [microsoft/markitdown](https://github.com/microsoft/markitdown): Python library for converting documents and files in different formats, including Office documents and PDFs, into Markdown.

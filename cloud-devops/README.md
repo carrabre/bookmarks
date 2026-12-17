@@ -26,15 +26,19 @@
 ## Self-Hosting and Infrastructure Services
 
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted): Directory of open-source network services and web applications that can be hosted on your own infrastructure.
+- [coollabsio/coolify](https://github.com/coollabsio/coolify): Open source, self-hosted PaaS, an alternative to Vercel, Heroku, and Netlify, for deploying applications, databases, and services on your own server.
 - [replit/datacat](https://github.com/replit/datacat): Open-source, self-hosted observability platform that centralizes metrics, logs, distributed traces, dashboards, and alerts, with support for OpenTelemetry, Datadog compatibility, and storage in PostgreSQL or ClickHouse.
 - [Self-Hosted Apps and Alternatives](https://selfh.st/apps/): Directory of applications that can be hosted on your own infrastructure, featuring open-source and self-hosted alternatives to commercial services and SaaS solutions.
 
 ## Systems, Shell, and Administration
 
 - [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell): Tools, frameworks, utilities, and reference materials for the command line and environments such as Bash, Fish, and Zsh.
+- [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil): Windows utility that installs programs in bulk and applies system tweaks, fixes, and updates from a single interface.
+- [files-community/Files](https://github.com/files-community/Files): Modern open source file manager for Windows, with tabs, dual panes, tags, and Git integration.
 - [github/gitignore](https://github.com/github/gitignore): Collection of `.gitignore` file templates for different languages, frameworks, and tools.
 - [Goblinmine/homelab-diagram](https://github.com/Goblinmine/homelab-diagram): Python tool for automatically generating homelab infrastructure diagrams from YAML files. Represents devices, switches, VLANs, network connections, servers, virtual machines, containers, storage, and infrastructure topology. Exports diagrams in SVG and PNG formats.
 - [krezio/roomy](https://github.com/krezio/roomy): Open-source Windows application that identifies disk space usage and simplifies the cleanup of unnecessary files, including application caches, browsers, games, Windows updates, and temporary files, providing explanations for each item and safe cleanup options.
+- [microsoft/PowerToys](https://github.com/microsoft/PowerToys): Microsoft collection of Windows utilities, such as FancyZones, PowerToys Run, bulk renaming, and a color picker.
 - [moul/awesome-ssh](https://github.com/moul/awesome-ssh): Resources, tools, and references for SSH, OpenSSH, authentication, and remote connection management.
 - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): Large collection of tools, manuals, cheatsheets, commands, references, and resources for infrastructure, DevOps, security, and systems administration professionals.
 

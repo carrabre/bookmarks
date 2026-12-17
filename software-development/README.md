@@ -8,9 +8,11 @@
 - [adamsitnik/awesome-dot-net-performance](https://github.com/adamsitnik/awesome-dot-net-performance): Curated collection of books, courses, training sessions, talks, blogs, and open-source projects about performance and optimization in the .NET ecosystem.
 - [AWS Toolkit for Visual Studio](https://aws.amazon.com/pt/visualstudio/): Extension that integrates AWS services into Visual Studio, facilitating cloud application development, debugging, and deployment.
 - [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore): Cross-platform .NET framework for developing modern web applications, APIs, and services designed to run in on-premises or cloud environments.
+- [dotnet/BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet): Library for measuring .NET code performance with reliable benchmarks and detailed reports.
 - [dotnet/roslyn](https://github.com/dotnet/roslyn): .NET compiler platform for C# and Visual Basic, providing advanced APIs for syntactic and semantic analysis and the development of code tools.
 - [ELMAH (Error Logging Modules and Handlers)](https://elmah.github.io/): Library for ASP.NET applications that logs, stores, and provides access to information about errors and exceptions occurring during execution.
 - [Free .NET Decompiler and Assembly Browser](https://www.jetbrains.com/pt-br/decompiler/): Free JetBrains tool for decompiling .NET assemblies, exploring reconstructed source code, and analyzing libraries and applications.
+- [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy): Open source, cross-platform .NET decompiler and assembly browser, with PDB generation and ReadyToRun support.
 - [Miscellaneous Utility Library](https://jonskeet.uk/csharp/miscutil/): Collection of utility classes and methods for .NET, developed by Jon Skeet, providing additional functionality beyond the framework's standard libraries.
 - [NuGet Must Haves](https://nugetmusthaves.com/): Directory of popular and recommended NuGet packages for .NET projects, making it easier to discover useful libraries and dependencies.
 - [thangchung/awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core): Catalog of libraries, tools, frameworks, and applications in the .NET ecosystem.
@@ -25,7 +27,10 @@
 
 ## Development Tools and Command Line
 
+- [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide): Smart replacement for the cd command that learns the most used directories and lets you jump to them with a few letters.
+- [dandavison/delta](https://github.com/dandavison/delta): Git pager with syntax highlighting and side-by-side view for diff, blame, and grep.
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything): Project that aims to make software usable by agents through command-line interfaces, creating an agent-native interaction layer.
+- [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit): Terminal UI for Git that simplifies operations such as partial staging, interactive rebase, and conflict resolution.
 - [microsoft/vscode](https://github.com/microsoft/vscode): Microsoft's cross-platform code editor, extensible through plugins and suitable for different languages and development workflows.
 
 ## Compilers and Programming Languages

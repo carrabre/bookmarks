@@ -26,4 +26,6 @@
 
 ## Geração de Imagens e Referências Visuais
 
+- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI): Interface e backend open source baseados em nós para montar workflows de geração de imagens, vídeo e áudio com modelos de difusão executados localmente.
+- [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus): Software open source de geração de imagens baseado em Stable Diffusion XL, focado em prompts simples e execução local com poucos ajustes manuais.
 - [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts): Biblioteca de prompts com exemplos visuais para geração de imagens usando os modelos Nano Banana do Google Gemini.
