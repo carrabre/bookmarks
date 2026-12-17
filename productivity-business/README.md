@@ -12,6 +12,7 @@
 
 ## Financial Management and Invoicing
 
+- [achannarasappa/ticker](https://github.com/achannarasappa/ticker): Terminal tool for tracking stock, cryptocurrency, and derivatives prices and the value of portfolio positions in real time, with support for multiple cost basis lots and pre- and post-market quotes.
 - [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii): Personal financial management application for tracking income, expenses, budgets, accounts, and cash flow.
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): Financial and business management application offering invoicing, quotes, project management, time tracking, and payment monitoring, with a self-hosting option.
 
