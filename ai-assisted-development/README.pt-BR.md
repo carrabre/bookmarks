@@ -12,6 +12,7 @@
 - [garrytan/gstack](https://github.com/garrytan/gstack): Conjunto de ferramentas e workflows para Claude Code que transforma o agente de programação em uma equipe de especialistas, com papéis como CEO, Designer, Engenheiro de Software, Gerente de Engenharia, Release Manager e QA.
 - [generalaction/emdash](https://github.com/generalaction/emdash): Ambiente de desenvolvimento agentic open source que permite executar múltiplos agentes de programação em paralelo e utilizar diferentes provedores de modelos.
 - [openai/codex](https://github.com/openai/codex): Agente de programação leve que executa no terminal e auxilia na realização de tarefas de desenvolvimento de software.
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code): Interface open source para controlar agentes de programação como Claude Code, Codex e OpenCode no desktop, na web e no celular, com worktrees, revisão de diffs e acesso remoto.
 - [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad): Ferramenta para gerenciar múltiplos agentes de programação em terminais, incluindo Claude Code, Codex e OpenCode.
 - [Traycer](https://traycer.ai/): Ferramenta de desenvolvimento assistido por IA que ajuda a planejar, implementar e revisar alterações de código.
 - [Twigpine/openclaude](https://github.com/Twigpine/openclaude): Ferramenta de programação com agentes projetada para executar em diferentes ambientes e utilizar diferentes provedores.
@@ -45,6 +46,7 @@
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model): Plugin open source para apoiar atividades de projeto e revisão de software com agentes, incluindo fluxos orientados a especificações.
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify): Ferramenta para agentes de IA que transforma bases de código, documentos e arquivos multimídia em grafos de conhecimento navegáveis, facilitando a compreensão de projetos, a descoberta de dependências e a recuperação de contexto.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman): Skill e proxy para agentes de programação que reduz o consumo de tokens por meio de respostas mais concisas.
+- [mksglu/context-mode](https://github.com/mksglu/context-mode): Plugin local e gratuito para agentes de programação que mantém a saída das ferramentas fora da janela de contexto, em um índice SQLite pesquisável.
 - [nagisanzenin/nonhuman](https://github.com/nagisanzenin/nonhuman): Skill compacta para agentes de programação que otimiza a execução de tarefas de desenvolvimento, priorizando eficiência no uso de tokens, redução de chamadas e respostas mais objetivas, sem comprometer requisitos de segurança, validação e qualidade do código.
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem): Sistema de contexto persistente para agentes que captura atividades das sessões, comprime informações e recupera contexto relevante em sessões futuras.
 - [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight): Sistema de memória para agentes de IA que aprende continuamente a partir das interações e informações armazenadas.

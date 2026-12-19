@@ -20,6 +20,8 @@
 ## Modelos e Inferência Local
 
 - [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp): Implementação em C/C++ para inferência de modelos de linguagem, com foco em execução eficiente em diferentes tipos de hardware.
+- [lxe/inference-optimization](https://github.com/lxe/inference-optimization): Biblioteca de técnicas para acelerar a inferência de LLMs, com detalhes de implementação, resultados medidos, limitações e API de consulta.
+- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude): Engine de inferência open source que distribui modelos entre GPU, RAM e SSD para executá-los em computadores comuns, com conexão a agentes de programação.
 - [mudler/LocalAI](https://github.com/mudler/LocalAI): Engine open source compatível com APIs de IA para executar modelos de linguagem, visão, áudio, imagem e vídeo em hardware próprio, inclusive sem GPU.
 - [ollama/ollama](https://github.com/ollama/ollama): Ferramenta para executar localmente modelos de linguagem, incluindo famílias como Kimi, DeepSeek, Qwen, Gemma e outros.
 - [open-webui/open-webui](https://github.com/open-webui/open-webui): Interface web para interação com modelos de IA, com suporte a Ollama, APIs compatíveis com OpenAI, RAG e instalação própria.
@@ -28,6 +30,7 @@
 
 ## Machine Learning e Deep Learning
 
+- [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers): Coleção de formalizações em Lean 4 de artigos de matemática e computação, geradas por IA e sujeitas a erros de formalização, com biblioteca compartilhada de definições e teoremas.
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind): Projeto educacional para implementação e treinamento de pequenos modelos de linguagem (LLMs) do zero utilizando PyTorch. Abrange arquitetura Transformer, Mixture of Experts (MoE), tokenização, pré-treinamento, fine-tuning supervisionado (SFT), LoRA, RLHF, RLAIF, aprendizado por reforço para agentes e destilação de modelos.
 - [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning): Lista curada de frameworks, bibliotecas e ferramentas de Machine Learning.
 - [karpathy/minGPT](https://github.com/karpathy/minGPT): Reimplementação minimalista, em PyTorch, do treinamento do modelo GPT (Generative Pretrained Transformer).
@@ -35,6 +38,7 @@
 - [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup): Ferramenta para fine-tuning de modelos de linguagem a partir de uma configuração YAML, com técnicas voltadas a treinar modelos em hardware de consumo.
 - [openai/math](https://github.com/openai/math): Projeto relacionado à formalização e verificação de conceitos matemáticos utilizando Lean.
 - [unslothai/unsloth](https://github.com/unslothai/unsloth): Ferramenta para fine-tuning e execução local de LLMs com treinamento mais rápido e menor uso de memória de GPU.
+- [weightspacelabs/theta](https://github.com/weightspacelabs/theta): Modelo fundacional que codifica pesos de redes neurais em um espaço latente compacto e os decodifica em redes funcionais.
 
 ## Ciência de Dados e MLOps
 

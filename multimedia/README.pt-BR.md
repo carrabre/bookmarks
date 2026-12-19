@@ -22,6 +22,7 @@
 
 ## Geração de Conteúdo Audiovisual
 
+- [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents): Skill para agentes de programação que transforma uma imagem de referência em cena cinematográfica em tempo real com Three.js.
 - [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts): Habilidade para Claude que automatiza a criação de vídeos curtos com histórias animadas, combinando Three.js e Remotion.
 - [remotion-dev/skills](https://github.com/remotion-dev/skills): Habilidades para agentes de IA criarem e manipularem vídeos com o framework Remotion.
 

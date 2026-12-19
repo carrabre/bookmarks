@@ -12,6 +12,7 @@
 - [garrytan/gstack](https://github.com/garrytan/gstack): Set of tools and workflows for Claude Code that transforms the coding agent into a team of specialists, with roles such as CEO, Designer, Software Engineer, Engineering Manager, Release Manager, and QA.
 - [generalaction/emdash](https://github.com/generalaction/emdash): Open-source agentic development environment that allows multiple coding agents to run in parallel and use different model providers.
 - [openai/codex](https://github.com/openai/codex): Lightweight coding agent that runs in the terminal and assists with software development tasks.
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code): Open-source interface for controlling coding agents such as Claude Code, Codex, and OpenCode on desktop, web, and mobile, with worktrees, diff review, and remote access.
 - [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad): Tool for managing multiple coding agents in terminals, including Claude Code, Codex, and OpenCode.
 - [Traycer](https://traycer.ai/): AI-assisted development tool that helps plan, implement, and review code changes.
 - [Twigpine/openclaude](https://github.com/Twigpine/openclaude): Agent-based coding tool designed to run in different environments and use different providers.
@@ -45,6 +46,7 @@
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model): Open-source plugin to support software design and review activities with agents, including specification-driven workflows.
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify): Tool for AI agents that transforms codebases, documents, and multimedia files into navigable knowledge graphs, facilitating project understanding, dependency discovery, and context retrieval.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman): Skill and proxy for coding agents that reduces token consumption through more concise responses.
+- [mksglu/context-mode](https://github.com/mksglu/context-mode): Free, local plugin for coding agents that keeps tool output out of the context window, in a searchable SQLite index.
 - [nagisanzenin/nonhuman](https://github.com/nagisanzenin/nonhuman): Compact skill for coding agents that optimizes development task execution by prioritizing token efficiency, reducing calls, and producing more concise responses without compromising security, validation, or code quality requirements.
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem): Persistent context system for agents that captures session activities, compresses information, and retrieves relevant context in future sessions.
 - [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight): Memory system for AI agents that continuously learns from interactions and stored information.

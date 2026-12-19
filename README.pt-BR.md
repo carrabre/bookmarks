@@ -33,6 +33,7 @@ Dentro de cada pasta, os links são agrupados por tópicos e ordenados alfabetic
 | [`games`](games/README.pt-BR.md) | Jogos para jogar e recursos para desenvolver e modificar jogos. |
 | [`geospatial-3d`](geospatial-3d/README.pt-BR.md) | Modelagem 3D, captura de movimento, inteligência geoespacial e geolocalização. |
 | [`hardware-iot`](hardware-iot/README.pt-BR.md) | Arquitetura e aceleração de hardware, robótica, automação residencial e redes. |
+| [`law`](law/README.pt-BR.md) | Legislação, jurisprudência e formalização do direito. |
 | [`marketing-seo`](marketing-seo/README.pt-BR.md) | SEO, automação de marketing, prospecção de vendas e pesquisa de mercado. |
 | [`multimedia`](multimedia/README.pt-BR.md) | Processamento de áudio e vídeo, transcrição, geração audiovisual e comunicação por voz e vídeo. |
 | [`productivity-business`](productivity-business/README.pt-BR.md) | CRM, finanças, gestão de projetos, produtividade pessoal, publicação e business intelligence. |

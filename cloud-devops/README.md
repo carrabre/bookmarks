@@ -16,6 +16,7 @@
 - [johnlokerse/awesome-azure-devops](https://github.com/johnlokerse/awesome-azure-devops): Articles, blogs, and references from Microsoft and the community about Azure DevOps.
 - [martcus/awesome-azure-devops](https://github.com/martcus/awesome-azure-devops): Collection of useful resources for working with Azure DevOps.
 - [networktocode/awesome-network-automation](https://github.com/networktocode/awesome-network-automation): Resources and tools for network automation.
+- [openriti-platform/openriti](https://github.com/openriti-platform/openriti): Open-source, self-hosted internal developer platform for running applications, infrastructure resources, and AI agents on Kubernetes, formerly called OpenChoreo.
 - [sdras/awesome-actions](https://github.com/sdras/awesome-actions): Reusable GitHub Actions for automating continuous integration and delivery workflows.
 - [wmariuss/awesome-devops](https://github.com/wmariuss/awesome-devops): Curated list of platforms, tools, practices, and reference materials related to DevOps.
 
@@ -34,10 +35,12 @@
 
 - [alebcay/awesome-shell](https://github.com/alebcay/awesome-shell): Tools, frameworks, utilities, and reference materials for the command line and environments such as Bash, Fish, and Zsh.
 - [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil): Windows utility that installs programs in bulk and applies system tweaks, fixes, and updates from a single interface.
+- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox): Application that turns an old Android phone into a desk panel for the computer, with PC monitoring, coding agent sessions, media, and touch controls.
 - [files-community/Files](https://github.com/files-community/Files): Modern open source file manager for Windows, with tabs, dual panes, tags, and Git integration.
 - [github/gitignore](https://github.com/github/gitignore): Collection of `.gitignore` file templates for different languages, frameworks, and tools.
 - [Goblinmine/homelab-diagram](https://github.com/Goblinmine/homelab-diagram): Python tool for automatically generating homelab infrastructure diagrams from YAML files. Represents devices, switches, VLANs, network connections, servers, virtual machines, containers, storage, and infrastructure topology. Exports diagrams in SVG and PNG formats.
 - [krezio/roomy](https://github.com/krezio/roomy): Open-source Windows application that identifies disk space usage and simplifies the cleanup of unnecessary files, including application caches, browsers, games, Windows updates, and temporary files, providing explanations for each item and safe cleanup options.
+- [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor): Open-source application that displays the battery level of wireless mice, headsets, keyboards, and controllers on the Windows taskbar.
 - [microsoft/PowerToys](https://github.com/microsoft/PowerToys): Microsoft collection of Windows utilities, such as FancyZones, PowerToys Run, bulk renaming, and a color picker.
 - [moul/awesome-ssh](https://github.com/moul/awesome-ssh): Resources, tools, and references for SSH, OpenSSH, authentication, and remote connection management.
 - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): Large collection of tools, manuals, cheatsheets, commands, references, and resources for infrastructure, DevOps, security, and systems administration professionals.

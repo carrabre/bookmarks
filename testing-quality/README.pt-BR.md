@@ -5,6 +5,7 @@
 
 ## Testes Automatizados e QA
 
+- [anomalyco/tear](https://github.com/anomalyco/tear): Kit de testes determinísticos e baseados em propriedades para encontrar bugs de concorrência, estado e protocolo em aplicações reais, com redução e reprodução exata das falhas.
 - [e2e-inc/e2e](https://github.com/e2e-inc/e2e): Framework de automação de testes end-to-end para aplicações web e mobile, com recursos para testes de interface e fluxos automatizados.
 - [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow): Plataforma self-hosted para disponibilizar simuladores de dispositivos iOS e Android via streaming, facilitando testes mobile e atividades de QA em equipe.
 - [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance): Guia aberto e verificação pré-submissão para evitar rejeições na App Store e no Google Play, com padrões de rejeição documentados e correções, checagens de privacy manifest e Data safety, prazos regulatórios acompanhados e uma skill para agentes de programação.

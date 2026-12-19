@@ -22,6 +22,7 @@
 
 ## Audiovisual Content Generation
 
+- [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents): Skill for coding agents that turns a reference image into a real-time cinematic scene with Three.js.
 - [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts): Skill for Claude that automates the creation of short videos with animated stories, combining Three.js and Remotion.
 - [remotion-dev/skills](https://github.com/remotion-dev/skills): Skills for AI agents to create and manipulate videos using the Remotion framework.
 

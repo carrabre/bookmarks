@@ -33,6 +33,7 @@ Within each folder, links are grouped by topic and sorted alphabetically.
 | [`games`](games/README.md) | Games to play and resources for developing and modding games. |
 | [`geospatial-3d`](geospatial-3d/README.md) | 3D modeling, motion capture, geospatial intelligence, and geolocation. |
 | [`hardware-iot`](hardware-iot/README.md) | Hardware architecture and acceleration, robotics, home automation, and networking. |
+| [`law`](law/README.md) | Legislation, case law, and formalization of law. |
 | [`marketing-seo`](marketing-seo/README.md) | SEO, marketing automation, sales prospecting, and market research. |
 | [`multimedia`](multimedia/README.md) | Audio and video processing, transcription, audiovisual generation, and voice and video communication. |
 | [`productivity-business`](productivity-business/README.md) | CRM, finance, project management, personal productivity, publishing, and business intelligence. |

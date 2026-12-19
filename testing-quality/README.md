@@ -5,6 +5,7 @@
 
 ## Automated Testing and QA
 
+- [anomalyco/tear](https://github.com/anomalyco/tear): Deterministic and property-based testing toolkit for finding concurrency, state, and protocol bugs in real applications, with shrinking and exact replay of failures.
 - [e2e-inc/e2e](https://github.com/e2e-inc/e2e): End-to-end test automation framework for web and mobile applications, with features for interface testing and automated workflows.
 - [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow): Self-hosted platform for providing iOS and Android device simulators via streaming, facilitating mobile testing and team QA activities.
 - [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance): Open playbook and pre-submission guard for avoiding App Store and Google Play rejections, with documented rejection patterns and fixes, privacy manifest and Data safety checks, tracked regulatory deadlines, and a skill for coding agents.
