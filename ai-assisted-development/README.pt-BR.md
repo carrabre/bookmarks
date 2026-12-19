@@ -32,6 +32,7 @@
 - [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills): Diretório de tutoriais, guias e coleções de skills para agentes de IA.
 - [mattpocock/skills](https://github.com/mattpocock/skills): Coleção de habilidades e práticas para agentes de desenvolvimento, baseada em fluxos de trabalho de engenharia de software.
 - [microsoft/skills](https://github.com/microsoft/skills): Coleção oficial da Microsoft com skills, agentes especializados, templates AGENTS.md e configurações MCP para ferramentas de desenvolvimento com IA, abrangendo Azure SDK, Microsoft AI Foundry, Python, .NET, TypeScript, Java e Rust.
+- [openai/plugins](https://github.com/openai/plugins): Coleção selecionada de exemplos de plugins para Codex, com manifests, skills, agentes, comandos, hooks, configurações MCP e recursos complementares.
 - [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills): Lista de habilidades, recursos e ferramentas para personalizar fluxos de trabalho com Claude, especialmente Claude Code.
 - [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills): Coleção de habilidades para agentes de IA, compatíveis com ferramentas como Claude Code, Codex, Gemini CLI e Cursor.
 - [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents): Coleção de subagentes especializados para OpenAI Codex, organizados por áreas como desenvolvimento, arquitetura, infraestrutura, segurança, dados e inteligência artificial.
