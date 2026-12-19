@@ -13,12 +13,19 @@
 ## Financial Management and Invoicing
 
 - [achannarasappa/ticker](https://github.com/achannarasappa/ticker): Terminal tool for tracking stock, cryptocurrency, and derivatives prices and the value of portfolio positions in real time, with support for multiple cost basis lots and pre- and post-market quotes.
+- [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital): Independent financial accounting platform with intelligent reporting, invoicing, expenses, inventory, and payment management, as an alternative to QuickBooks, Xero, and Wave.
 - [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii): Personal financial management application for tracking income, expenses, budgets, accounts, and cash flow.
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): Financial and business management application offering invoicing, quotes, project management, time tracking, and payment monitoring, with a self-hosting option.
+
+## ERP and Business Management
+
+- [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr): Open-source ERP and CRM web application for managing contacts, suppliers, invoices, orders, inventory, scheduling, accounting, and other company activities.
+- [frappe/erpnext](https://github.com/frappe/erpnext): Free and open-source ERP system for managing accounting, CRM, manufacturing, distribution, procurement, projects, human resources, and retail operations.
 
 ## Project and Operations Management
 
 - [kanboard/kanboard](https://github.com/kanboard/kanboard): Open-source, self-hosted project management software based on the Kanban methodology.
+- [kimai/kimai](https://github.com/kimai/kimai): Open-source, web-based time-tracking application for managing timesheets, generating reports, creating invoices, and tracking work for freelancers, teams, and organizations.
 - [Worklenz/worklenz](https://github.com/Worklenz/worklenz): Integrated project management tool for teams, bringing together task management, resources, schedules, and time tracking.
 
 ## Educational Management
@@ -35,6 +42,7 @@
 - [Leandro-Juan/paladio](https://github.com/Leandro-Juan/paladio): Self-hosted travel planner with an AI assistant that builds personalized itineraries, tracks flight and hotel prices, manages budgets, and keeps bookings private on your own server.
 - [localsend/localsend](https://github.com/localsend/localsend): Open source, cross-platform app for sending files and messages between devices on the local network without internet, an alternative to AirDrop.
 - [ShareX/ShareX](https://github.com/ShareX/ShareX): Open source Windows app that captures and records the screen, annotates, runs OCR, and uploads the result to dozens of destinations.
+- [spacecowboy/Feeder](https://github.com/spacecowboy/Feeder): Android feed reader for subscribing to and reading RSS, Atom, and JSON Feed sources.
 
 ## Publishing and Social Media
 

@@ -30,6 +30,7 @@
 ## Agentes Especializados e Aplicações
 
 - [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness): Ambiente de execução baseado em agentes para apoiar o aprendizado de assuntos complexos.
+- [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive): Agente open source de voz e tela para macOS que entende solicitações faladas e controla o computador para executar tarefas.
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): Biblioteca de skills científicas para agentes de IA, com recursos validados e integração a bases de dados nas áreas de biologia, química, medicina, descoberta de medicamentos e outras disciplinas.
 - [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills): Coleção de skills e workflows para Claude voltados à análise de mercados financeiros, acompanhamento de carteiras, identificação de oportunidades, análise técnica, dimensionamento de posições, backtesting e gerenciamento de risco. Inclui ferramentas de journaling e avaliação de desempenho para estruturar e aprimorar processos de investimento e trading.
 - [trycompai/crm](https://github.com/trycompai/crm): CRM de código aberto projetado para interação e operação por agentes de inteligência artificial.
