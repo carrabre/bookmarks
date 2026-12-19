@@ -14,6 +14,7 @@
 - [Ant Games](https://antgames.ai/): A collection of free original browser games with no sign-up, nothing to install, and no pay to win (plays directly in the browser; site carries ads).
 - [Armor Games](https://armorgames.com/): Platform known for strategy, tower defense, adventure, and puzzle games.
 - [CrazyGames](https://www.crazygames.com/): HTML5 gaming platform with a diverse catalog and direct browser access.
+- [Daily Caffeine Quiz](https://www.prefecturestea.com/daily-caffeine-quiz): Free, no-signup 5-round daily higher-or-lower browser game comparing caffeine levels across Japanese teas, matcha, and coffee using MAFF/MEXT/USDA/CSPI figures.
 - [Kongregate](https://www.kongregate.com/): Historic online gaming platform with an extensive collection of casual games, strategy, RPGs, puzzles, and multiplayer games.
 - [Poki](https://poki.com/): Online gaming platform featuring free titles across different genres, organized into categories and available directly in the browser.
 

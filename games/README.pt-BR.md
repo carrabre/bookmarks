@@ -14,6 +14,7 @@
 - [Ant Games](https://antgames.ai/): Coleção de jogos originais gratuitos para navegador, sem cadastro, instalação ou pay-to-win (joga diretamente no navegador; o site exibe anúncios).
 - [Armor Games](https://armorgames.com/): Plataforma conhecida por jogos de estratégia, defesa de torres, aventura e quebra-cabeças.
 - [CrazyGames](https://www.crazygames.com/): Plataforma de jogos HTML5 com catálogo diversificado e acesso direto pelo navegador.
+- [Daily Caffeine Quiz](https://www.prefecturestea.com/daily-caffeine-quiz): Jogo diário gratuito de navegador, sem cadastro, com 5 rodadas de maior ou menor comparando o teor de cafeína entre chás japoneses, matcha e café com dados MAFF/MEXT/USDA/CSPI.
 - [Kongregate](https://www.kongregate.com/): Plataforma histórica de jogos online, com um amplo acervo de jogos casuais, estratégia, RPG, quebra-cabeças e multiplayer.
 - [Poki](https://poki.com/): Plataforma de jogos online com títulos gratuitos de diferentes gêneros, organizados por categorias e disponíveis diretamente no navegador.
 
