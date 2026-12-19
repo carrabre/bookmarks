@@ -12,6 +12,7 @@
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): Estrutura extensível de execução de agentes da DeepSeek, baseada em uma arquitetura orientada a plugins.
 - [FareedKhan-dev/all-agentic-architectures](https://github.com/FareedKhan-dev/all-agentic-architectures): Biblioteca e material de referência com arquiteturas de IA agentic, incluindo padrões como Reflexion, LATS, GraphRAG, MemGPT e Voyager, além de benchmarks.
 - [huggingface/smolagents](https://github.com/huggingface/smolagents): Biblioteca minimalista da Hugging Face para criar agentes que executam ações escrevendo código Python, compatível com diversos modelos.
+- [langbot-app/LangBot](https://github.com/langbot-app/LangBot): Plataforma para executar agentes de IA em aplicações de chat, com workflows, conhecimento, plugins e integrações para serviços de mensagens e provedores de modelos.
 - [langflow-ai/langflow](https://github.com/langflow-ai/langflow): Plataforma visual open source para construir e implantar agentes e workflows de IA, com editor de fluxos e exposição como API ou servidor MCP.
 - [langgenius/dify](https://github.com/langgenius/dify): Plataforma colaborativa para construção de workflows agentic, pipelines RAG e aplicações com modelos e ferramentas de IA, disponível em nuvem, VPC ou instalação própria.
 - [lobehub/lobehub](https://github.com/lobehub/lobehub): Plataforma de superagentes de IA que permite integrar assistentes especializados aos ambientes de conversação e colaboração de equipes.
