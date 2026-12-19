@@ -11,7 +11,7 @@
 
 ## Jogos de Navegador
 
-- [AntGames](https://ant.games/): Portal de jogos gratuitos para navegador, com catálogo diversificado de gêneros e acesso direto aos títulos.
+- [Ant Games](https://antgames.ai/): Coleção de jogos originais gratuitos para navegador, sem cadastro, instalação ou pay-to-win (joga diretamente no navegador; o site exibe anúncios).
 - [Armor Games](https://armorgames.com/): Plataforma conhecida por jogos de estratégia, defesa de torres, aventura e quebra-cabeças.
 - [CrazyGames](https://www.crazygames.com/): Plataforma de jogos HTML5 com catálogo diversificado e acesso direto pelo navegador.
 - [Kongregate](https://www.kongregate.com/): Plataforma histórica de jogos online, com um amplo acervo de jogos casuais, estratégia, RPG, quebra-cabeças e multiplayer.
